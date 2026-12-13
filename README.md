@@ -35,11 +35,7 @@ I connect interfaces to APIs, keep my code organized, and I'm growing into full-
 | **DVWA Penetration Testing** | Documented vulnerabilities with proof of concept (Cyber Security course) | Kali Linux · DVWA · nmap |
 | **Network Design** | Routers, switches, DHCP and DNS (Computer Networks course) | Cisco Packet Tracer |
 
-## 🐍 Contribution snake
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fatmahajajj/fatmahajajj/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
-</p>
 
 ## 📊 GitHub stats
 
